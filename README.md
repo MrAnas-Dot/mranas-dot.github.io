@@ -1,5 +1,7 @@
 # Mohamed Anas — Portfolio
 
+**Live:** https://mranas-dot.github.io/
+
 An animated, single-page portfolio for a full stack developer, built with
 **React + Vite + Tailwind CSS v4 + Framer Motion**.
 
@@ -52,11 +54,21 @@ public/
 
 ## Deploy
 
-Any static host works — Vercel, Netlify, Cloudflare Pages, GitHub Pages.
+The site is hosted on **GitHub Pages** at https://mranas-dot.github.io/
+(source repo: `MrAnas-Dot/mranas-dot.github.io`).
 
-- **Vercel / Netlify:** import the repo, build command `npm run build`,
-  output directory `dist`.
-- **GitHub Pages:** set `base: '/<repo-name>/'` in `vite.config.js`, then build.
+Because this is a **user site**, `vite.config.js` needs no `base` override —
+assets resolve from `/`.
+
+To publish an update:
+
+```bash
+npm run build
+npx gh-pages -d dist --nojekyll -b gh-pages -m "deploy"
+```
+
+Pages rebuilds automatically from the `gh-pages` branch. Any static host also
+works — Vercel, Netlify, Cloudflare Pages: build `npm run build`, output `dist`.
 
 ## Accessibility & performance notes
 
